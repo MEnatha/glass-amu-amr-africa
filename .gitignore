@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.env
+.DS_Store
+Thumbs.db
+
+# WHO data are not republished here
+data/raw/
+data/processed/

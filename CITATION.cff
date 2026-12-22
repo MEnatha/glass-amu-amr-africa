@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, and cite the World Health Organization as the source of the GLASS data."
+title: "Antibiotic use and bloodstream pathogen resistance in the WHO African Region: analysis code"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - given-names: Enatha
+    family-names: Mukantwari
+    affiliation: "University of Rwanda"
+  - given-names: Kizito
+    family-names: Nkurikiyeyezu
+    affiliation: "University of Rwanda"
+  - given-names: Nadine
+    family-names: Rujeni
+    affiliation: "University of Rwanda"
+keywords:
+  - antimicrobial resistance
+  - antimicrobial use
+  - bloodstream infections
+  - WHO GLASS
+  - WHO African Region

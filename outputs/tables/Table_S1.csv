@@ -1,0 +1,14 @@
+Characteristic,All-combination set,High-resistance set
+AMR records,1179,499
+AMU country-year-ATC4 records,440,385
+Matched observations,538,229
+Unmatched AMR records,641,270
+Matched (%),45.6,45.9
+Countries in AMR records,23,23
+Countries in matched data,11,11
+Countries with complete overlap,5,6
+Countries with partial overlap,6,5
+Countries with no overlap,12,12
+ATC4 classes in matched data,8,7
+Combinations in AMR records,38,13
+Combinations in matched data,34,13

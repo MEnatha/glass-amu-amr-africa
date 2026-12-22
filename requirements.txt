@@ -1,0 +1,7 @@
+# Analysis done in Python 3.11.5; Python 3.9 or later is needed
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7
+jupyter
