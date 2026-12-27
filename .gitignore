@@ -1,9 +1,20 @@
-.ipynb_checkpoints/
+# WHO data, and the record-level datasets made from them, stay on your computer
+data/glass_resistance/*
+data/glass_antibiotic_use/*
+data/who_totals/*
+!data/*/README.md
+outputs/data/
+Master_AMU_dataset*
+Resistance_to_*
+WHO_GLASSAMC_TC*
+resistance_1179.csv
+linked_538.csv
+use_by_class.csv
+use_by_aware.csv
+# Copies of the notebooks with their results, and the Excel copy of the tables
+outputs/notebooks/
+*.xlsx
+# Python
 __pycache__/
-.env
-.DS_Store
-Thumbs.db
-
-# WHO data are not republished here
-data/raw/
-data/processed/
+.ipynb_checkpoints/
+.venv/

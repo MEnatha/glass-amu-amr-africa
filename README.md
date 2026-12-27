@@ -1,60 +1,64 @@
-# Antibiotic use and bloodstream pathogen resistance in the WHO African Region
+# Antibiotic use and bloodstream resistance in the WHO African Region
 
-Code and outputs for the article:
+Analysis code for the manuscript:
 
-> Mukantwari E, Nkurikiyeyezu K, Rujeni N. *Integrated analysis of Antibiotic use and Pathogen Resistance trends reveals increasing Constrained Treatment Options for Severe Bloodstream infections in Africa.*
+> Mukantwari E, Nkurikiyeyezu K, Rujeni N. *High resistance to empirically used antibiotics against bloodstream infections in the WHO African Region: a multi-country ecological analysis of surveillance data.* Manuscript in preparation, 2026.
 
-This is an ecological study of aggregated data from the WHO Global Antimicrobial Resistance and Use Surveillance System (GLASS). It covers antibiotic consumption in 2016–2023 and resistance in bloodstream infections in 2020–2023. The data contain no patient-level information.
+The study uses country-level data from the WHO Global Antimicrobial Resistance and Use Surveillance System (GLASS). The results describe surveillance patterns. **They must not be used to choose treatment for individual patients.**
 
-## Folders
+## Data
 
-| Folder | Contents |
-| --- | --- |
-| `data/` | The list of WHO files needed, in [DATA_SOURCES.md](data/DATA_SOURCES.md). The data themselves are not included. |
-| `notebooks/` | The analysis, in the order it runs |
-| `outputs/` | Tables (CSV) and figures (PNG and PDF) made by the notebooks |
+The WHO files, and the record-level datasets made from them (cleaned and linked), are **not included**, because WHO's terms restrict passing its data to third parties. Notebook 01 rebuilds the datasets from the WHO files. Please get the files from WHO:
 
-## Notebooks
+| Data | Where to get them | Where to put them |
+|---|---|---|
+| Bloodstream resistance, 2020 to 2023 (16 files) | [WHO GLASS dashboard](https://worldhealthorg.shinyapps.io/glass-dashboard/) | `data/glass_resistance/` ([file names and filters](data/glass_resistance/README.md)) |
+| Antibiotic use, 2016 to 2023 (1 file) | [WHO GLASS dashboard](https://worldhealthorg.shinyapps.io/glass-dashboard/) | `data/glass_antibiotic_use/` ([columns needed](data/glass_antibiotic_use/README.md)) |
+| Total antibiotic use by country | [WHO data service, indicator GLASSAMC_TC](https://ghoapi.azureedge.net/api/GLASSAMC_TC) | Run `python get_who_totals.py` ([details](data/who_totals/README.md)) |
 
-| Notebook | Produces |
-| --- | --- |
-| `01_prepare_data.ipynb` | Clean resistance and consumption datasets |
-| `02_resistance_and_trends.ipynb` | Tables 2–5, S2 and S3; Figures 4 and 5 |
-| `03_consumption_and_resistance.ipynb` | Figures 3 and 6 |
-| `04_ecological_models.ipynb` | Tables 6, S1 and S4–S14; Figure S1 |
-| `05_check_against_manuscript.ipynb` | Compares the main calculated results with the numbers in the paper |
+More about GLASS: https://www.who.int/initiatives/glass. WHO's terms for using its data: https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions
 
-Table 1 and Figures 1 and 2 are not made by code. The counts shown in Figure 2 are in `outputs/tables/Table_S1.csv`. The layout of the figures here may differ from the published versions.
+The two GLASS datasets were downloaded on 5 November 2025, and the WHO totals on 24 December 2026. WHO may update them. Files downloaded later may give slightly different results.
+
+The map borders in `data/map/` come from [Natural Earth](https://www.naturalearthdata.com/) (public domain).
 
 ## How to run
 
-The analysis for the article was done in Python 3.11.5. The notebooks also give the same results in Python 3.9 and 3.13.
+Python 3.11 or 3.12.
 
-1. Install [Anaconda](https://www.anaconda.com/download) or Python 3.9 or later.
-2. Download this repository and open a terminal in its folder.
-3. Get the WHO files and put them in the folders listed in [DATA_SOURCES.md](data/DATA_SOURCES.md).
-4. Run `pip install -r requirements.txt`.
-5. Run `jupyter notebook` and open the `notebooks` folder.
-6. Run notebooks 1 to 5 in order. In each one, restart the kernel and run all cells. Notebook 1 makes the clean datasets in `data/processed/`, and notebook 4 adds the matched ones.
+```
+python -m pip install -r requirements.txt
+python get_who_totals.py
+python run_all.py
+```
 
-## Two sets of pathogen–antibiotic combinations
+Or open the notebooks in Jupyter and run them in order, from 01 to 05.
 
-Notebook 4 runs the matched consumption–resistance models on two sets, because the result depends on which combinations are included:
+| Notebook | What it makes |
+|---|---|
+| `01_prepare_data.ipynb` | Cleaned and linked datasets, Table S1 |
+| `02_resistance_tables.ipynb` | Tables 1 to 5, Tables S2 to S4, time trends |
+| `03_use_and_resistance.ipynb` | Class-level comparison, Table 6, Tables S5 and S6, Figure 7, Figure S1 |
+| `04_figures.ipynb` | Figures 1 to 6 |
+| `05_check_against_manuscript.ipynb` | Compares your results with the tables and main numbers in the manuscript |
 
-- **All-combination set:** every pathogen–antibiotic combination.
-- **High-resistance set:** 13 combinations with at least 30 susceptibility test results and pooled resistance of at least 50%, without minocycline in *Acinetobacter* spp.
+`notebooks/m1_common.py` holds the antibiotic classification and shared functions. `expected/` holds the manuscript's tables, used by notebook 05.
 
-`outputs/tables/Table_S13.csv` shows both results side by side.
+## Results
 
-## Points to know when reusing the data
+| Folder or file | What it holds |
+|---|---|
+| `outputs/figures/` | Figures 1 to 7 and Supplementary Figure S1 (PNG; Figures 1 to 7 also as TIFF) |
+| `outputs/tables/` | Tables 1 to 6, Supplementary Tables S1 to S6, and the country totals shown in Figure 3 |
+| `outputs/text_values.csv` | Main numbers quoted in the text |
+| `outputs/check_result.csv` | Result of notebook 05: all values match the manuscript |
 
-- The raw consumption file repeats values across its rows. Adding up the raw rows inflates consumption, so notebook 1 keeps one value per country, year, ATC4 class and route.
-- GLASS also reports a combined third-generation cephalosporin indicator for *E. coli*. It stays in `amr_clean.csv` (62 of 1,241 records) but left out of every analysis, because those antibiotics are also reported singly.
-- Resistance is reported separately for each pathogen–antibiotic combination. The data cannot show whether the same isolates were resistant to several antibiotics.
-- The countries reporting to GLASS changed from year to year.
+Running the notebooks writes these files again. It also makes `outputs/data/` (cleaned and linked datasets), which stays on your computer. Figures may differ slightly in layout from the published ones.
 
-## Licence and citation
+## Licence
 
-The code is under the [MIT License](LICENSE). The licence does not cover WHO's data. See [DATA_SOURCES.md](data/DATA_SOURCES.md) for where to get them and WHO's terms. WHO has not reviewed or endorsed this work.
+The code is under the MIT licence (`LICENSE`). The licence does not cover WHO data. The use of WHO data does not imply that WHO endorses this work.
 
-To cite this repository, use **Cite this repository** on its GitHub page.
+## Funding
+
+Artificial Intelligence for Development (AI4D) programme, supported by the UK government and Canada's International Development Research Centre (IDRC).

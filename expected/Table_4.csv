@@ -1,0 +1,5 @@
+﻿Pathogen,"Resistance in 2020, %","Resistance in 2023, %","Absolute change, percentage points",OR per year (95% CI),P value,FDR-adjusted P value
+Salmonella spp.,2.6,19.4,16.8,2.00 (1.50–2.67),<0.001,<0.001
+Escherichia coli,26.0,32.0,6.0,1.08 (0.98–1.18),0.103,0.137
+Acinetobacter spp.,59.3,64.8,5.5,1.03 (0.96–1.10),0.393,0.393
+Klebsiella pneumoniae,47.5,52.9,5.4,1.08 (1.03–1.14),0.003,0.006

@@ -1,0 +1,18 @@
+﻿Antibiotic,Therapeutic group,WHO AWaRe category
+Ampicillin,Penicillins,Access
+Amoxicillin,Penicillins,Access
+Co-trimoxazole (trimethoprim–sulfamethoxazole),Co-trimoxazole,Access
+Gentamicin,Aminoglycosides,Access
+Amikacin,Aminoglycosides,Access
+Minocycline,Tetracyclines,Watch
+Cefotaxime,Cephalosporins (third generation),Watch
+Ceftriaxone,Cephalosporins (third generation),Watch
+Ceftazidime,Cephalosporins (third generation),Watch
+Cefepime,Cephalosporins (fourth generation),Watch
+Ciprofloxacin,Fluoroquinolones,Watch
+Levofloxacin,Fluoroquinolones,Watch
+Ertapenem,Carbapenems,Watch
+Imipenem,Carbapenems,Watch
+Meropenem,Carbapenems,Watch
+Colistin,Polymyxins,Reserve
+Tigecycline,Glycylcyclines,Reserve

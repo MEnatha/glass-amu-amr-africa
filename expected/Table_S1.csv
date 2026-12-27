@@ -1,0 +1,15 @@
+﻿Characteristic,Value
+AMR records in the source files,"1,241"
+"Composite third-generation cephalosporin records for E. coli, excluded",62
+Eligible AMR records,"1,179"
+"AMU country–year–ATC4 records in the ATC4 classes studied (13 Member States, 2016–2023)",440
+"Of these, from 2020–2023 (39 country-years)",312
+Matched AMR–AMU observations,538 (45.6%)
+Unmatched AMR records,641 (54.4%)
+Countries represented in the AMR records,23
+Countries represented in the matched dataset,11
+"Countries with complete, partial and no overlap","5, 6 and 12"
+Surveillance years represented,4 (2020–2023)
+ATC4 antibiotic classes in the matched dataset,8
+Pathogen–antibiotic combinations in the AMR records,38
+Pathogen–antibiotic combinations in the matched dataset,34

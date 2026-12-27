@@ -1,0 +1,5 @@
+﻿Pathogen,Reporting countries,Tested antibiotics,Total interpretable AST,Total resistant isolates,"Weighted resistance, % (95% CI)"
+Acinetobacter spp.,18,7,"96,356","58,409",60.6 (60.3–60.9)
+Klebsiella pneumoniae,23,11,"274,035","137,516",50.2 (50.0–50.4)
+Escherichia coli,22,12,"179,914","52,966",29.4 (29.2–29.7)
+Salmonella spp.,16,8,"25,240","2,934",11.6 (11.2–12.0)

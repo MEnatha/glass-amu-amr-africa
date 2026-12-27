@@ -1,3 +1,12 @@
-,count,mean,std,min,25%,50%,75%,max
-ResistancePct,229.0,69.0604029492073,23.222296818179995,0.0,58.819241982507286,73.81671701913393,87.17948717948718,100.0
-DID,229.0,1.1694502503580786,1.705905275214652,0.0,0.010565443,0.444755589,1.359125498,8.337008049
+﻿Pathogen,Countries included,No. of countries,Records,Unadjusted OR per year (95% CI),P value,Adjusted OR per year (95% CI),P value
+All pathogens,All countries,23,"1,179",1.08 (1.02–1.13),0.007,1.05 (1.03–1.07),<0.001
+All pathogens,Without South Africa,22,"1,062",1.10 (1.02–1.19),0.013,1.10 (1.05–1.14),<0.001
+Acinetobacter spp.,All countries,18,154,1.03 (0.96–1.10),0.393,0.92 (0.86–0.97),0.003
+Acinetobacter spp.,Without South Africa,17,133,0.94 (0.75–1.17),0.558,1.12 (0.86–1.45),0.391
+Escherichia coli,All countries,22,449,1.08 (0.98–1.18),0.103,1.09 (1.06–1.11),<0.001
+Escherichia coli,Without South Africa,21,413,1.09 (0.98–1.22),0.116,1.12 (1.06–1.20),<0.001
+Klebsiella pneumoniae,All countries,23,450,1.08 (1.03–1.14),0.003,1.08 (1.07–1.09),<0.001
+Klebsiella pneumoniae,Without South Africa,22,415,1.09 (0.99–1.21),0.092,1.11 (1.01–1.22),0.038
+Salmonella spp.,All countries,16,126,2.00 (1.50–2.67),<0.001,1.15 (0.95–1.40),0.160
+Salmonella spp.,Without South Africa,15,101,1.76 (1.39–2.24),<0.001,1.17 (0.76–1.79),0.474
+Salmonella spp.,Without DR Congo,15,115,1.00 (0.76–1.31),1.000,1.04 (0.83–1.29),0.745

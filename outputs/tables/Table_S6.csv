@@ -1,3 +1,8 @@
-Term,Beta,SE,Lower95,Upper95,P,N,R2
-logDID,6.5908703696278375,1.0725596320467197,4.4886921195447345,8.69304861971094,7.996753983551547e-10,229,0.12381378302500579
-YearC,-0.9062119506518903,1.438465048183732,-3.7255516381116784,1.9131277368078976,0.5287041493456686,229,0.0017682844970327016
+﻿Data,Model,n,β,95% CI (HC3),P value,95% CI (country-clustered),P value,R²
+All combinations,Unadjusted,538,11.45,9.59 to 13.31,<0.001,9.88 to 13.02,<0.001,0.21
+All combinations,Main model: pathogen representation and country,538,11.36,9.50 to 13.23,<0.001,9.25 to 13.47,<0.001,0.36
+All combinations,Main model plus pathogen identity,538,12.30,10.49 to 14.10,<0.001,10.46 to 14.13,<0.001,0.49
+All combinations,Main model plus antibiotic class (ATC4),538,8.50,2.53 to 14.46,0.005,2.12 to 14.88,0.009,0.59
+Without South Africa,Main model,426,12.13,10.09 to 14.17,<0.001,10.46 to 13.81,<0.001,0.33
+Records with at least 30 AST results,Main model,363,12.34,10.13 to 14.56,<0.001,8.81 to 15.88,<0.001,0.40
+Consumption scaled to WHO totals of 24 December 2026,Main model,538,11.49,9.61 to 13.37,<0.001,9.49 to 13.49,<0.001,0.36

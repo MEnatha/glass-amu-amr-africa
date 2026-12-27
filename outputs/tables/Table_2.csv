@@ -1,5 +1,5 @@
-PathogenName,Countries,Antibiotics,Records,AST,Resistant,Pct,Lower95,Upper95
-Acinetobacter spp.,18,7,154,96356,58409,60.61791689152725,60.30899705296492,60.92599014732477
-Klebsiella pneumoniae,23,11,450,274035,137516,50.181911069753866,49.99470709070381,50.36910994876861
-Escherichia coli,22,12,449,179914,52966,29.439621152328336,29.22946008640536,29.650660195088292
-Salmonella spp.,16,8,126,25240,2934,11.624405705229794,11.234815775259364,12.025675178144866
+﻿Pathogen,Reporting countries,Tested antibiotics,Total interpretable AST,Total resistant isolates,"Weighted resistance, % (95% CI)"
+Acinetobacter spp.,18,7,"96,356","58,409",60.6 (60.3–60.9)
+Klebsiella pneumoniae,23,11,"274,035","137,516",50.2 (50.0–50.4)
+Escherichia coli,22,12,"179,914","52,966",29.4 (29.2–29.7)
+Salmonella spp.,16,8,"25,240","2,934",11.6 (11.2–12.0)

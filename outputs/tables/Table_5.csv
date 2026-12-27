@@ -1,11 +1,48 @@
-PathogenName,AntibioticName,Countries,Years,Records,AST,Resistant,Pct,Lower95,Upper95
-Escherichia coli,Ampicillin,14,3,22,5212,4324,82.9623944742901,81.9175220616017,83.95871338626182
-Klebsiella pneumoniae,Ceftriaxone,21,4,53,19823,14868,75.00378348383191,74.39622110644417,75.60165687421542
-Klebsiella pneumoniae,Cefotaxime,20,4,42,25099,18361,73.15430893661102,72.6025480636533,73.69898325528781
-Acinetobacter spp.,Imipenem,14,4,29,22515,16420,72.92915833888519,72.3449016619531,73.50559210736854
-Acinetobacter spp.,Meropenem,16,4,34,23766,17316,72.86038879070942,72.29137766000837,73.4220109581886
-Klebsiella pneumoniae,Co-trimoxazole,23,4,60,34446,24819,72.05190733321722,71.57557842061402,72.52331828449745
-Klebsiella pneumoniae,Ceftazidime,20,4,44,33067,23212,70.196873015393,69.70155732295169,70.68749663151735
-Escherichia coli,Levofloxacin,11,4,16,563,389,69.09413854351688,65.15838227371037,72.77109459400224
-Escherichia coli,Co-trimoxazole,22,4,57,21824,15028,68.8599706744868,68.24233533951374,69.4709677167233
-Acinetobacter spp.,Gentamicin,17,4,43,24289,16571,68.22429906542057,67.63591129423958,68.80692317206568
+﻿Antibiotic,AWaRe,Pathogen,Reporting countries,Interpretable AST,Resistant isolates,"Weighted resistance, % (95% CI)"
+Penicillins,,,,,,
+Ampicillin,Access,Escherichia coli,14,"5,212","4,324",83.0 (81.9–84.0)
+Co-trimoxazole,,,,,,
+Co-trimoxazole,Access,Klebsiella pneumoniae,23,"34,446","24,819",72.1 (71.6–72.5)
+Co-trimoxazole,Access,Escherichia coli,22,"21,824","15,028",68.9 (68.2–69.5)
+Aminoglycosides,,,,,,
+Gentamicin,Access,Acinetobacter spp.,17,"24,289","16,571",68.2 (67.6–68.8)
+Amikacin,Access,Acinetobacter spp.,17,"13,558","7,732",57.0 (56.2–57.9)
+Tetracyclines,,,,,,
+Minocycline,Watch,Acinetobacter spp.,3,146,85,58.2 (50.1–65.9)
+Cephalosporins,,,,,,
+Ceftriaxone,Watch,Klebsiella pneumoniae,21,"19,823","14,868",75.0 (74.4–75.6)
+Ceftriaxone,Watch,Escherichia coli,21,"12,923","5,299",41.0 (40.2–41.9)
+Ceftriaxone,Watch,Salmonella spp.,13,"3,423","1,138",33.2 (31.7–34.8)
+Cefotaxime,Watch,Klebsiella pneumoniae,20,"25,099","18,361",73.2 (72.6–73.7)
+Cefotaxime,Watch,Escherichia coli,19,"16,356","6,093",37.3 (36.5–38.0)
+Cefotaxime,Watch,Salmonella spp.,10,"3,949",887,22.5 (21.2–23.8)
+Ceftazidime,Watch,Klebsiella pneumoniae,20,"33,067","23,212",70.2 (69.7–70.7)
+Ceftazidime,Watch,Escherichia coli,19,"20,989","6,764",32.2 (31.6–32.9)
+Ceftazidime,Watch,Salmonella spp.,10,"2,231",74,3.3 (2.7–4.1)
+Cefepime,Watch,Klebsiella pneumoniae,19,"31,065","19,336",62.2 (61.7–62.8)
+Cefepime,Watch,Escherichia coli,17,"19,436","5,355",27.6 (26.9–28.2)
+Fluoroquinolones,,,,,,
+Ciprofloxacin,Watch,Klebsiella pneumoniae,23,"35,231","16,938",48.1 (47.6–48.6)
+Ciprofloxacin,Watch,Escherichia coli,22,"22,348","8,317",37.2 (36.6–37.9)
+Ciprofloxacin,Watch,Salmonella spp.,16,"4,584",778,17.0 (15.9–18.1)
+Levofloxacin,Watch,Escherichia coli,11,563,389,69.1 (65.2–72.8)
+Levofloxacin,Watch,Klebsiella pneumoniae,12,"1,078",595,55.2 (52.2–58.1)
+Levofloxacin,Watch,Salmonella spp.,2,28,8,28.6 (15.3–47.1)†
+Carbapenems,,,,,,
+Imipenem,Watch,Acinetobacter spp.,14,"22,515","16,420",72.9 (72.3–73.5)
+Imipenem,Watch,Klebsiella pneumoniae,17,"31,348","6,023",19.2 (18.8–19.7)
+Imipenem,Watch,Escherichia coli,16,"19,862",323,1.6 (1.5–1.8)
+Imipenem,Watch,Salmonella spp.,8,"3,929",12,0.3 (0.2–0.5)
+Meropenem,Watch,Acinetobacter spp.,16,"23,766","17,316",72.9 (72.3–73.4)
+Meropenem,Watch,Klebsiella pneumoniae,17,"33,090","6,630",20.0 (19.6–20.5)
+Meropenem,Watch,Escherichia coli,17,"20,857",592,2.8 (2.6–3.1)
+Meropenem,Watch,Salmonella spp.,6,"3,443",22,0.6 (0.4–1.0)
+Ertapenem,Watch,Klebsiella pneumoniae,12,"28,145","6,614",23.5 (23.0–24.0)
+Ertapenem,Watch,Escherichia coli,12,"17,945",462,2.6 (2.4–2.8)
+Ertapenem,Watch,Salmonella spp.,6,"3,653",15,0.4 (0.2–0.7)
+Polymyxins,,,,,,
+Colistin,Reserve,Klebsiella pneumoniae,5,"1,643",120,7.3 (6.1–8.7)
+Colistin,Reserve,Acinetobacter spp.,2,"1,067",32,3.0 (2.1–4.2)
+Colistin,Reserve,Escherichia coli,4,"1,599",20,1.3 (0.8–1.9)
+Glycylcyclines,,,,,,
+Tigecycline,Reserve,Acinetobacter spp.,1,"11,015",253,2.3 (2.0–2.6)

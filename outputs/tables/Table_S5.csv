@@ -1,4 +1,18 @@
-Variable_1,Variable_2,rho,P,N
-ResistancePct,DID,0.43315462731175053,6.861851378928359e-12,229
-ResistancePct,Year,-0.04853802270241535,0.4648249289725769,229
-DID,Year,-0.008538527560136705,0.8977480515086796,229
+﻿Characteristic,Value
+Observations,538
+Countries,11
+Pathogen–antibiotic combinations,34
+Escherichia coli,218
+Klebsiella pneumoniae,200
+Acinetobacter spp.,65
+Salmonella spp.,55
+"Resistance, %: mean ± SD",48.12 ± 32.65
+"Resistance, %: median (IQR)",55.56 (14.29–75.76)
+"Resistance, %: minimum–maximum",0.00–100.00
+"Antibiotic-class consumption, DID: mean ± SD",0.883 ± 1.392
+"Antibiotic-class consumption, DID: median (IQR)",0.269 (0.002–0.967)
+"Antibiotic-class consumption, DID: minimum–maximum",0.000–8.337
+"Pathogen representation, %: mean ± SD",34.9 ± 18.0
+"Pathogen representation, %: median (IQR)",34.6 (23.8–49.4)
+"Pathogen representation, %: minimum–maximum",1.8–100.0
+"Spearman’s ρ, resistance and consumption (P value)",0.422 (<0.001)
